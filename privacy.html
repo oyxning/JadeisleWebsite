@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="桐谷霁屿（南京）科技发展有限公司隐私政策，详细说明个人信息的收集、使用、存储、共享方式，以及用户的权利和隐私保护措施。">
+    <title>隐私政策 - 桐谷霁屿</title>
+    <link rel="icon" href="favcion.jpg" type="image/jpeg">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --bg: #edf4ff; --surface: #ffffff; --surface-alt: #f5f9ff; --text: #0f172a;
+            --muted: #5b6b84; --primary: #3b82f6; --primary-strong: #1d4ed8; --accent: #60a5fa;
+            --border: #d9e6fb; --shadow-sm: 0 10px 26px rgba(15, 23, 42, 0.05);
+            --shadow-md: 0 18px 42px rgba(15, 23, 42, 0.08); --radius: 20px;
+        }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Segoe UI Variable', 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif;
+            color: var(--text); line-height: 1.7; overflow-x: hidden;
+            background: linear-gradient(180deg, #f8fbff 0%, var(--bg) 100%);
+            -webkit-font-smoothing: antialiased;
+        }
+        .container { width: min(1180px, calc(100% - 40px)); margin: 0 auto; }
+        .navbar {
+            position: fixed; inset: 0 0 auto 0; z-index: 1200;
+            background: rgba(254, 254, 255, 0.95); backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+        }
+        .nav-shell {
+            min-height: 78px; display: flex; align-items: center; gap: 22px;
+        }
+        .logo {
+            display: flex; align-items: center; gap: 12px; margin-right: auto;
+        }
+        .logo img { height: 48px; }
+        .logo-text { font-weight: 700; font-size: 1.2rem; }
+        .nav-links {
+            display: flex; gap: 8px; align-items: center;
+        }
+        .nav-links a {
+            font-size: 0.95rem; font-weight: 500; color: #1e293b;
+            padding: 9px 14px; border-radius: 999px;
+            transition: color 0.2s ease, background 0.2s ease;
+        }
+        .nav-cta {
+            padding: 10px 16px; font-size: 0.92rem;
+            border: none; display: inline-flex; align-items: center; justify-content: center;
+            gap: 8px; border-radius: 999px; font-weight: 600; letter-spacing: 0.2px;
+            color: #ffffff; background: linear-gradient(135deg, var(--primary), var(--accent));
+            box-shadow: 0 14px 28px rgba(59, 130, 246, 0.35);
+        }
+        .mobile-menu {
+            width: 42px; height: 42px; border-radius: 12px;
+            border: 1px solid rgba(148, 163, 184, 0.3); background: #ffffff;
+            display: none; align-items: center; justify-content: center;
+            font-size: 1.05rem; color: var(--primary-strong);
+        }
+        .legal-container {
+            max-width: 800px; margin: 0 auto; padding: 40px 20px;
+        }
+        .legal-header {
+            margin-bottom: 40px; text-align: center;
+        }
+        .legal-header h1 {
+            font-size: 28px; margin-bottom: 16px;
+        }
+        .legal-content {
+            line-height: 1.8;
+        }
+        .legal-content h2 {
+            font-size: 20px; margin: 30px 0 15px;
+        }
+        .legal-content h3 {
+            font-size: 16px; margin: 20px 0 10px;
+        }
+        .legal-content p {
+            margin-bottom: 15px;
+        }
+        .legal-content ul {
+            margin-bottom: 15px; padding-left: 20px;
+        }
+        .legal-content li {
+            margin-bottom: 8px;
+        }
+        @media (max-width: 900px) {
+            .nav-links, .nav-cta { display: none; }
+            .mobile-menu { display: inline-flex; }
+        }
+        @media (max-width: 640px) {
+            .container {
+                width: min(1180px, calc(100% - 28px));
+            }
+            .legal-container {
+                padding: 20px 15px;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="css/style.css" defer>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" defer>
+    <style>
+        .legal-container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 120px 20px 60px;
+        }
+        .legal-header {
+            margin-bottom: 40px;
+            text-align: center;
+        }
+        .legal-header h1 {
+            font-size: 28px;
+            margin-bottom: 16px;
+        }
+        .legal-content {
+            line-height: 1.8;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-sm);
+            border: 1px solid rgba(148, 163, 184, 0.22);
+        }
+        .legal-content h2 {
+            font-size: 20px;
+            margin: 30px 0 15px;
+            color: var(--primary-strong);
+        }
+        .legal-content h3 {
+            font-size: 16px;
+            margin: 20px 0 10px;
+        }
+        .legal-content p {
+            margin-bottom: 15px;
+            color: var(--muted);
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-shell">
+            <a class="logo" href="./">
+                <img src="halflogo.png" alt="桐谷霁屿" width="48" height="48">
+                <span class="logo-text">桐谷霁屿Jadeisle</span>
+            </a>
+            <div class="nav-links">
+                <a href="./">首页</a>
+                <a href="about/">关于我们</a>
+                <a href="services/">业务服务</a>
+                <a href="projects/">项目案例</a>
+                <a href="partners/">合作伙伴</a>
+                <a href="contact/">联系我们</a>
+            </div>
+                        <button class="mobile-menu" type="button" aria-label="打开导航菜单">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+    <div class="legal-container">
+        <div class="legal-header">
+            <h1>隐私政策</h1>
+            <p>更新日期：2026年03月17日</p>
+            <p>生效日期：2026年03月17日</p>
+        </div>
+        
+        <div class="legal-content">
+            <p>桐谷霁屿（南京）科技发展有限公司（以下简称“本公司”或“我们”）深知个人信息对您的重要性，我们将按照《中华人民共和国个人信息保护法》、《中华人民共和国网络安全法》、《中华人民共和国数据安全法》等法律法规的规定，采取相应安全保护措施，尽力保护您的个人信息安全可控。请您在使用我们的产品/服务前，仔细阅读并充分理解本《隐私政策》（以下简称“本政策”）。</p>
+            
+            <h2>一、 我们如何收集和使用您的个人信息</h2>
+            <p>个人信息是指以电子或者其他方式记录的与已识别或者可识别的自然人有关的各种信息。我们仅会出于本政策所述的以下目的，收集和使用您的个人信息：</p>
+            <ul>
+                <li><strong>业务联系与需求沟通：</strong> 当您通过网站表单、客服邮箱或热线联系我们时，我们需要收集您的<strong>姓名/称呼、联系电话、电子邮箱、企业名称及职位</strong>，以便我们的业务顾问与您取得联系并提供针对性的解决方案。</li>
+                <li><strong>提供定制化服务：</strong> 在向您提供网站建设、系统定制、智能应用落地等服务过程中，我们可能需要收集与您的业务需求相关的系统日志、操作记录及必要的业务数据。</li>
+                <li><strong>安全保障与风控：</strong> 为了保障您使用我们服务时的系统安全，防范欺诈及网络攻击，我们会自动收集您的<strong>设备信息（如设备型号、操作系统版本）、IP地址、浏览器类型、访问日期和时间</strong>等日志信息。</li>
+            </ul>
+            <p>若我们将您的信息用于本政策未载明的其他用途，或者将基于特定目的收集而来的信息用于其他目的时，会事先征求您的同意。</p>
+            
+            <h2>二、 我们如何共享、转让、公开披露您的个人信息</h2>
+            <p><strong>（一）共享</strong></p>
+            <p>我们不会与本公司以外的任何公司、组织和个人共享您的个人信息，但以下情况除外：</p>
+            <ul>
+                <li>在获取明确同意的情况下共享；</li>
+                <li>根据法律法规规定，或按政府主管部门的强制性要求进行共享；</li>
+                <li><strong>与授权合作伙伴共享：</strong> 仅为实现本政策中声明的目的，我们的某些服务将由授权合作伙伴（如云服务提供商、短信服务商、物流公司等）提供。我们仅会出于合法、正当、必要、特定、明确的目的共享您的个人信息，并要求他们按照我们的说明、本隐私政策以及其他任何相关的保密和安全措施来处理个人信息。</li>
+            </ul>
+            <p><strong>（二）转让</strong></p>
+            <p>我们不会将您的个人信息转让给任何公司、组织和个人，但在涉及合并、收购或破产清算时，如涉及到个人信息转让，我们会要求新的持有您个人信息的公司、组织继续受此隐私政策的约束，否则我们将要求该公司、组织重新向您征求授权同意。</p>
+            <p><strong>（三）公开披露</strong></p>
+            <p>我们仅会在以下情况下，公开披露您的个人信息：</p>
+            <p>1. 获得您明确同意后；<br>2. 基于法律的披露：在法律、法律程序、诉讼或政府主管部门强制性要求的情况下。</p>
+
+            <h2>三、 我们如何保护您的个人信息</h2>
+            <p>我们已使用符合业界标准的安全防护措施保护您提供的个人信息，防止数据遭到未经授权访问、公开披露、使用、修改、损坏或丢失。我们会采取一切合理可行的措施，保护您的个人信息。例如，在您的浏览器与“服务”之间交换数据时受 SSL 加密保护；我们会使用加密技术确保数据的保密性；我们会使用受信赖的保护机制防止数据遭到恶意攻击；我们会部署访问控制机制，确保只有授权人员才可访问个人信息。</p>
+
+            <h2>四、 您的权利</h2>
+            <p>按照中国相关的法律、法规、标准，我们保障您对自己的个人信息行使以下权利：</p>
+            <ul>
+                <li><strong>查阅、复制和转移权：</strong> 您有权查阅、复制您的个人信息。如您需要，您也可以请求我们将您的个人信息转移至您指定的个人信息处理者。</li>
+                <li><strong>更正、补充权：</strong> 当您发现我们处理的关于您的个人信息有错误或不完整时，您有权要求我们做出更正或补充。</li>
+                <li><strong>删除权：</strong> 在以下情形中，您可以向我们提出删除个人信息的请求：1）我们处理个人信息的行为违反法律法规；2）我们收集、使用您的个人信息，却未征得您的同意；3）您不再使用我们的产品或服务，或您注销了账号；4）我们不再为您提供产品或服务。</li>
+                <li><strong>撤回同意权：</strong> 您可以随时撤回您对我们处理您个人信息的授权同意。</li>
+            </ul>
+
+            <h2>五、 未成年人个人信息保护</h2>
+            <p>我们的产品、网站和服务主要面向企业客户及成年人。如果没有父母或监护人的同意，未成年人不得创建自己的用户账户。对于经父母同意而收集未成年人个人信息的情况，我们只会在受到法律允许、父母或监护人明确同意或者保护未成年人所必要的情况下使用或公开披露此信息。</p>
+
+            <h2>六、 本政策的更新</h2>
+            <p>我们可能适时对本政策进行修订。未经您明确同意，我们不会削减您按照本隐私政策所应享有的权利。我们会在本页面上发布对本政策所做的任何变更。对于重大变更，我们还会提供更为显著的通知。</p>
+
+            <h2>七、 如何联系我们</h2>
+            <p>如果您对本隐私政策有任何疑问、意见或建议，或需要行使您的相关权利，请通过以下方式与我们联系：</p>
+            <p>公司名称：桐谷霁屿（南京）科技发展有限公司<br>
+            联系电话：17558900601<br>
+            电子邮箱：mail@tongujiyu.cn<br>
+            公司地址：南京市建邺区平良大街89号负一层韶华工坊861号<br>
+            一般情况下，我们将在十五个工作日内予以回复并处理。</p>
+        </div>
+    </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a class="logo" href="./">
+                        <span class="logo-text">桐谷霁屿Jadeisle</span>
+                    </a>
+                    <p>专注企业数字体验重构，提供可落地、可运营、可增长的产品与技术方案。</p>
+                </div>
+                <div class="footer-col">
+                    <h4>快速导航</h4>
+                    <div class="footer-list">
+                        <a href="about/">关于我们</a>
+                        <a href="services/">业务服务</a>
+                        <a href="projects/">项目案例</a>
+                        <a href="partners/">合作伙伴</a>
+                        <a href="contact/">联系我们</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>社交与客服</h4>
+                    <div class="social-row">
+                        <a href="https://work.weixin.qq.com/kfid/kfc5f428f96529f9511" target="_blank" aria-label="微信"><i class="fab fa-weixin"></i></a>
+                        <a href="#" aria-label="微博"><i class="fab fa-weibo"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-wordmark">
+                    <span class="footer-wordmark-cn">桐谷霁屿</span>
+                    <span class="footer-wordmark-en">JADEISLE</span>
+                </div>
+                <p>&copy; 2026 桐谷霁屿（南京）科技发展有限公司. 保留所有权利.</p>
+                <p class="legal-links">
+                    <a href="terms.html">用户服务协议</a>
+                    <a href="privacy.html">隐私政策</a>
+                    <a href="cookie.html">Cookie政策</a>
+                    <a href="disclaimer.html">免责声明</a>
+                </p>
+                <p class="beian-links">
+                    <a href="https://beian.miit.gov.cn/" target="_blank" rel="noreferrer">苏ICP备2025225300号-1</a>
+                    <a href="https://beian.mps.gov.cn/#/query/webSearch?code=32010502011368" target="_blank" rel="noreferrer" class="beian-public">
+                        <img src="备案图标.png" alt="备案图标" width="16" height="16">
+                        苏公网安备32010502011368号
+                    </a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

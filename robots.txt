@@ -1,0 +1,29 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.tongujiyu.cn/sitemap.xml
+
+# 禁止抓取的文件类型
+Disallow: *.js$
+Disallow: *.css$
+Disallow: *.png$
+Disallow: *.jpg$
+Disallow: *.jpeg$
+Disallow: *.gif$
+Disallow: *.ico$
+
+# 针对特定爬虫的规则
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Sosospider
+Allow: /
+
+User-agent: YandexBot
+Allow: /
